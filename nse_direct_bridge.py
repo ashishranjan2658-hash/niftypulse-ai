@@ -338,6 +338,16 @@ def get_manifest():
     return FileResponse(BASE_DIR / "manifest.json", media_type="application/manifest+json")
 
 
+@app.get("/icon-192.png")
+def get_icon_192():
+    return FileResponse(BASE_DIR / "icon-192.png", media_type="image/png")
+
+
+@app.get("/icon-512.png")
+def get_icon_512():
+    return FileResponse(BASE_DIR / "icon-512.png", media_type="image/png")
+
+
 @app.get("/sw.js")
 def get_sw():
     return FileResponse(BASE_DIR / "sw.js", media_type="application/javascript")
